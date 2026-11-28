@@ -45,6 +45,15 @@ typedef union {
  */
 char *ipv4_address_to_string(const ipv4_address_t address, char *buffer, u32 size);
 
+/**
+ * @brief Obtain an IPv4 string from a dot separated IPv4 string
+ *
+ * @param[in] ip_str ip string "a.b.c.d"
+ *
+ * @return IPv4 from string, or 0 if unsuccessful
+ */
+ipv4_address_t ipv4_address_from_string(const char *ip_str);
+
 #ifdef __cplusplus
 }
 #endif
