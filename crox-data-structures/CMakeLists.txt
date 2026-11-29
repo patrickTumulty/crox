@@ -14,6 +14,10 @@ target_sources(${PROJECT_NAME}
         ${CMAKE_CURRENT_SOURCE_DIR}/src/standard_matrix.c
         ${CMAKE_CURRENT_SOURCE_DIR}/src/ipv4_address.c
         ${CMAKE_CURRENT_SOURCE_DIR}/src/linked_list.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/array_list.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/standard_array_list.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/greedy_array_list.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/array_list_view.c
 )
 
 target_include_directories(${PROJECT_NAME}
